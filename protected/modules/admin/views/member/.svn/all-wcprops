@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/natashine/!svn/ver/200/protected/modules/admin/views/member
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/natashine/!svn/ver/96/protected/modules/admin/views/member/update.php
+END
+changePassword.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/natashine/!svn/ver/113/protected/modules/admin/views/member/changePassword.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/7/protected/modules/admin/views/member/create.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/natashine/!svn/ver/199/protected/modules/admin/views/member/admin.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/natashine/!svn/ver/114/protected/modules/admin/views/member/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/200/protected/modules/admin/views/member/view.php
+END
+hierarchy.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/natashine/!svn/ver/200/protected/modules/admin/views/member/hierarchy.php
+END

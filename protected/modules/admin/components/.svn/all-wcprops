@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/202/protected/modules/admin/components
+END
+ServiceImageTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/natashine/!svn/ver/97/protected/modules/admin/components/ServiceImageTransaction.php
+END
+EmployeeTimesheetReport.php
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/natashine/!svn/ver/171/protected/modules/admin/components/EmployeeTimesheetReport.php
+END
+UserIdentity.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/natashine/!svn/ver/40/protected/modules/admin/components/UserIdentity.php
+END
+InvoiceFood.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/natashine/!svn/ver/202/protected/modules/admin/components/InvoiceFood.php
+END
+Quotation.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/natashine/!svn/ver/142/protected/modules/admin/components/Quotation.php
+END
+Invoice.php
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/natashine/!svn/ver/133/protected/modules/admin/components/Invoice.php
+END

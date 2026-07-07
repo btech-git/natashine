@@ -1,0 +1,56 @@
+<?php
+$this->breadcrumbs = array(
+	'Specifications'=>array('create'),
+	'Manage',
+);
+
+$this->menu = array(
+	array('label'=>'Create Specification', 'url'=>array('create')),
+);
+
+Yii::app()->clientScript->registerScript('search', "
+$('.search-button').click(function(){
+	$('.search-form').toggle();
+	return false;
+});
+$('.search-form form').submit(function(){
+	$.fn.yiiGridView.update('specification-grid', {
+		data: $(this).serialize()
+	});
+	return false;
+});
+");
+?>
+
+<h1>Manage Specifications</h1>
+
+<p>
+You may optionally enter a comparison operator (<b>&lt;</b>, <b>&lt;=</b>, <b>&gt;</b>, <b>&gt;=</b>, <b>&lt;&gt;</b>
+or <b>=</b>) at the beginning of each of your search values to specify how the comparison should be done.
+</p>
+
+
+<?php $this->widget('zii.widgets.grid.CGridView', array(
+	'id'=>'specification-grid',
+	'dataProvider'=>$model->search(),
+	'filter'=>$model,
+	'pager' => array('cssFile' => Yii::app()->baseUrl . '/css/main.css'),
+	'cssFile' => Yii::app()->baseUrl . '/css/main.css',
+	'columns'=>array(
+		'name',
+		array(
+			'name' => 'specification_package_id',
+			'filter' => CHtml::listData(SpecificationPackage::model()->findAll(), 'id', 'name'),
+			'value' => '$data->specificationPackage->name',
+		),
+		array(
+			'name'=>'is_inactive',
+			'filter'=>array(ActiveRecord::ACTIVE=>ActiveRecord::ACTIVE_LITERAL, ActiveRecord::INACTIVE=>ActiveRecord::INACTIVE_LITERAL),
+			'value'=>'$data->status',
+		),
+		array(
+			'class'=>'CButtonColumn',
+			'template'=>'{view},{update}',
+		),
+	),
+)); ?>

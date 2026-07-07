@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/natashine/!svn/ver/4/protected/generators/startup/templates/default
+END
+activerecord.php
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/natashine/!svn/ver/4/protected/generators/startup/templates/default/activerecord.php
+END
+useridentity.php
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/natashine/!svn/ver/4/protected/generators/startup/templates/default/useridentity.php
+END
+crudcontroller.php
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/natashine/!svn/ver/4/protected/generators/startup/templates/default/crudcontroller.php
+END
+controller.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/natashine/!svn/ver/4/protected/generators/startup/templates/default/controller.php
+END

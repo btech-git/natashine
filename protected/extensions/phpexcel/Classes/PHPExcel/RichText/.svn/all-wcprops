@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/natashine/!svn/ver/113/protected/extensions/phpexcel/Classes/PHPExcel/RichText
+END
+ITextElement.php
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/natashine/!svn/ver/113/protected/extensions/phpexcel/Classes/PHPExcel/RichText/ITextElement.php
+END
+Run.php
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/natashine/!svn/ver/113/protected/extensions/phpexcel/Classes/PHPExcel/RichText/Run.php
+END
+TextElement.php
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/natashine/!svn/ver/113/protected/extensions/phpexcel/Classes/PHPExcel/RichText/TextElement.php
+END

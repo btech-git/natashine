@@ -1,0 +1,227 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/natashine/!svn/ver/203/protected/models/custom
+END
+Membership.php
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/natashine/!svn/ver/56/protected/models/custom/Membership.php
+END
+Country.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/53/protected/models/custom/Country.php
+END
+Faq.php
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/natashine/!svn/ver/203/protected/models/custom/Faq.php
+END
+InvoiceFoodHeader.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/205/protected/models/custom/InvoiceFoodHeader.php
+END
+Booking.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/99/protected/models/custom/Booking.php
+END
+InvoiceHeader.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/natashine/!svn/ver/157/protected/models/custom/InvoiceHeader.php
+END
+Member.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/113/protected/models/custom/Member.php
+END
+PrivacyPolicy.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/natashine/!svn/ver/203/protected/models/custom/PrivacyPolicy.php
+END
+InvoiceFoodDetail.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/203/protected/models/custom/InvoiceFoodDetail.php
+END
+InvoiceDetail.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/natashine/!svn/ver/87/protected/models/custom/InvoiceDetail.php
+END
+EmployeeWork.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/natashine/!svn/ver/154/protected/models/custom/EmployeeWork.php
+END
+Home.php
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/natashine/!svn/ver/64/protected/models/custom/Home.php
+END
+Testimonial.php
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/natashine/!svn/ver/4/protected/models/custom/Testimonial.php
+END
+QuotationRequest.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/natashine/!svn/ver/87/protected/models/custom/QuotationRequest.php
+END
+EmployeeTimesheet.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/189/protected/models/custom/EmployeeTimesheet.php
+END
+ServiceImage.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/natashine/!svn/ver/97/protected/models/custom/ServiceImage.php
+END
+BookingSpecification.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/natashine/!svn/ver/98/protected/models/custom/BookingSpecification.php
+END
+HomeClean.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/natashine/!svn/ver/53/protected/models/custom/HomeClean.php
+END
+Banner.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/natashine/!svn/ver/78/protected/models/custom/Banner.php
+END
+Employee.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/natashine/!svn/ver/145/protected/models/custom/Employee.php
+END
+EmployeeBreak.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/natashine/!svn/ver/154/protected/models/custom/EmployeeBreak.php
+END
+EmployeeTrip.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/natashine/!svn/ver/154/protected/models/custom/EmployeeTrip.php
+END
+Service.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/97/protected/models/custom/Service.php
+END
+QuotationHeader.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/natashine/!svn/ver/87/protected/models/custom/QuotationHeader.php
+END
+Content.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/78/protected/models/custom/Content.php
+END
+Newsletter.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/natashine/!svn/ver/203/protected/models/custom/Newsletter.php
+END
+Bank.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/natashine/!svn/ver/142/protected/models/custom/Bank.php
+END
+QuotationDetail.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/natashine/!svn/ver/87/protected/models/custom/QuotationDetail.php
+END
+Gender.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/natashine/!svn/ver/203/protected/models/custom/Gender.php
+END
+SpecificationPackage.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/natashine/!svn/ver/69/protected/models/custom/SpecificationPackage.php
+END
+Specification.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/natashine/!svn/ver/69/protected/models/custom/Specification.php
+END
+EmployeeTemporary.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/natashine/!svn/ver/145/protected/models/custom/EmployeeTemporary.php
+END
+Affiliate.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/natashine/!svn/ver/98/protected/models/custom/Affiliate.php
+END
+ServiceSpecification.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/natashine/!svn/ver/69/protected/models/custom/ServiceSpecification.php
+END
+Admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/natashine/!svn/ver/77/protected/models/custom/Admin.php
+END
+ServiceCategory.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/natashine/!svn/ver/99/protected/models/custom/ServiceCategory.php
+END
+ContentType.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/natashine/!svn/ver/64/protected/models/custom/ContentType.php
+END

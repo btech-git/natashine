@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class
+END
+exception.class.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/exception.class.php
+END
+parsingCss.class.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/parsingCss.class.php
+END
+myPdf.class.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/myPdf.class.php
+END
+locale.class.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/locale.class.php
+END
+parsingHtml.class.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/parsingHtml.class.php
+END
+tcpdfConfig.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/natashine/!svn/ver/117/protected/extensions/html2pdf/_class/tcpdfConfig.php
+END

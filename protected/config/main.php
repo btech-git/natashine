@@ -31,7 +31,7 @@ return array(
 		
 		'gii'=>array(
 			'class'=>'system.gii.GiiModule',
-			'password'=>'natashine',
+			'password'=>'',
 		 	// If removed, Gii defaults to localhost only. Edit carefully to taste.
 			'ipFilters'=>array('127.0.0.1','::1'),
 			'generatorPaths'=>array(
@@ -80,7 +80,7 @@ return array(
 			'connectionString' => 'mysql:host=localhost;dbname=natashine',
 			'emulatePrepare' => true,
 			'username' => 'root',
-			'password' => 'Strike*Force1',
+			'password' => '',
 			'charset' => 'utf8',
 		),
 		/*
@@ -88,7 +88,7 @@ return array(
 			'connectionString' => 'mysql:host=localhost;dbname=c3nnatas_natashine',
 			'emulatePrepare' => true,
 			'username' => 'c3nnatas_wasis',
-			'password' => 'Strike*Force',
+			'password' => '',
 			'charset' => 'utf8',
 		),
 		
@@ -96,7 +96,7 @@ return array(
 			'connectionString' => 'mysql:host=localhost;dbname=c3nnatas_natashine',
 			'emulatePrepare' => true,
 			'username' => 'c3nnatas_wasis',
-			'password' => 'Strike-Force',
+			'password' => '',
 			'charset' => 'utf8',
 		),*/
 		
